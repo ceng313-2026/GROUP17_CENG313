@@ -32,3 +32,20 @@ def preprocess(df):
     num_cols = df.select_dtypes(include=[np.number]).columns
     df[num_cols] = df[num_cols].fillna(0)
     return df
+
+
+def extract_features_v2(df):
+    df = df.copy()
+    # ToF'ta -1 "sinyal yok" demek, ortalamaya katılmamalı
+    tof_cols = [c for c in df.columns if c.startswith('tof_')]
+    df[tof_cols] = df[tof_cols].replace(-1, np.nan)
+    # Bilekliğin yönünden daha az etkilenen toplam ivme büyüklüğü
+    df['acc_mag'] = np.sqrt(df['acc_x']**2 + df['acc_y']**2 + df['acc_z']**2)
+
+    sensor_cols = [c for c in df.columns if c.startswith(('acc_', 'rot_', 'thm_', 'tof_'))]
+    features = df.groupby('sequence_id')[sensor_cols].agg(['mean', 'std', 'min', 'max', 'median'])
+    features.columns = ['_'.join(col) for col in features.columns]
+
+    meta_cols = [c for c in ['sequence_id', 'subject', 'gesture'] if c in df.columns]
+    meta = df[meta_cols].drop_duplicates('sequence_id')
+    return meta.merge(features.reset_index(), on='sequence_id', how='left')
