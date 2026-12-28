@@ -1,6 +1,7 @@
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.model_selection import GroupShuffleSplit
 from sklearn.metrics import f1_score
+import pandas as pd
 
 def train_baseline(df):
     X = df.drop(columns=['sequence_id', 'subject', 'gesture'])
@@ -28,3 +29,19 @@ def blank_thm_tof(X):
     cols = [c for c in X.columns if c.startswith(('thm_', 'tof_'))]
     X[cols] = 0
     return X
+
+
+def train_augmented(df):
+    # train_baseline ile aynı ayırma; fark: eğitime thm/tof'u silinmiş bir kopya ekleniyor
+    X = df.drop(columns=['sequence_id', 'subject', 'gesture'])
+    y = df['gesture']
+    gss = GroupShuffleSplit(n_splits=1, test_size=0.2, random_state=42)
+    train_idx, val_idx = next(gss.split(X, y, df['subject']))
+
+    X_train, y_train = X.iloc[train_idx], y.iloc[train_idx]
+    X_train = pd.concat([X_train, blank_thm_tof(X_train)])
+    y_train = pd.concat([y_train, y_train])
+
+    model = RandomForestClassifier(n_estimators=100, random_state=42, n_jobs=-1)
+    model.fit(X_train, y_train)
+    return model, X.iloc[val_idx], y.iloc[val_idx]
