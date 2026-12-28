@@ -20,3 +20,11 @@ def train_baseline(df):
     preds = model.predict(X_val)
     score = f1_score(y_val, preds, average='macro')
     return model, score, X_val, y_val, preds
+
+
+def blank_thm_tof(X):
+    # IMU-only durumunu taklit eder: thm ve tof özelliklerini 0 yapar
+    X = X.copy()
+    cols = [c for c in X.columns if c.startswith(('thm_', 'tof_'))]
+    X[cols] = 0
+    return X
