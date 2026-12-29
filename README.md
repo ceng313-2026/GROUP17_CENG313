@@ -25,4 +25,4 @@
 | Assignment 1 | Random Forest baseline | 0.571 | 0.553 |
 | **Assignment 2** | Boosting + Extra Trees, separate IMU-only model | **0.788** | **0.785** |
 
-Both are late submissions. Our 5-fold validation average for the final model was 0.783, close to the Kaggle score.
+Both are late submissions. Our 5-fold validation average for the final model was 0.785, close to the Kaggle score.
