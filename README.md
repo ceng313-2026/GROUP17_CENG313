@@ -17,7 +17,12 @@
    ```bash
    pip install -r requirements.txt
    ```
-2. Open and run `assignment1_eda_baseline.ipynb`.
+2. Open and run `assignment1_eda_baseline.ipynb` and `assignment2_solution.ipynb`.
 
 ## Current Kaggle Score
-Kaggle late submission | Public 0.571 / Private 0.553
+| Assignment | Model | Public | Private |
+|---|---|---|---|
+| Assignment 1 | Random Forest baseline | 0.571 | 0.553 |
+| **Assignment 2** | Boosting + Extra Trees, separate IMU-only model | **0.788** | **0.785** |
+
+Both are late submissions. Our 5-fold validation average for the final model was 0.783, close to the Kaggle score.
