@@ -18,7 +18,7 @@ Metric: Hierarchical F1 = average of binary F1 (BFRB vs not) and macro F1 over t
 
 ## Approach
 - **Assignment 1:** EDA, mean/std features per sequence, Random Forest baseline with a subject-grouped split.
-- **Assignment 2:** we first showed that the baseline drops from 0.681 to 0.413 on IMU-only data, then built a new pipeline:
+- **Assignment 2:** we first showed that the baseline drops from 0.681 to 0.402 on IMU-only data, then built a new pipeline:
   - motion features (gravity-free acceleration, angular velocity, jerk, frequency), 4 time parts per sequence, ToF summary features
   - two models: one for all sensors, one IMU-only
   - data corrections: mirroring left-handed participants, removing two participants who wore the device upside down from training
@@ -58,10 +58,3 @@ Both are late submissions (the competition is closed). Our 5-fold validation ave
    ```
 2. Open and run `assignment1_eda_baseline.ipynb` and `assignment2_solution.ipynb`.
 
-## Current Kaggle Score
-| Assignment | Model | Public | Private |
-|---|---|---|---|
-| Assignment 1 | Random Forest baseline | 0.571 | 0.553 |
-| **Assignment 2** | Boosting + Extra Trees, separate IMU-only model | **0.788** | **0.785** |
-
-Both are late submissions. Our 5-fold validation average for the final model was 0.785, close to the Kaggle score.
