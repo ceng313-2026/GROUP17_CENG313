@@ -4,8 +4,10 @@
 **Kaggle Competition:** [CMI – Detect Behavior with Sensor Data](https://www.kaggle.com/competitions/cmi-detect-behavior-with-sensor-data)
 
 ## Group Members
-- Neslihan Sandıkcı - 23118080063
-- Feyza Öztürk - 24118080068
+| Name | Student ID | GitHub |
+|---|---|---|
+| Neslihan Sandıkcı | 23118080063 | [@nesli11](https://github.com/nesli11) |
+| Feyza Öztürk | 24118080068 | [](https://github.com/FEYZA_KULLANICI_ADI) |
 
 ## How to Download the Data
 1. Go to the [competition data page](https://www.kaggle.com/competitions/cmi-detect-behavior-with-sensor-data/data) and accept the competition rules.
