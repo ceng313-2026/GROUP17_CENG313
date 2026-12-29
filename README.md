@@ -7,7 +7,7 @@
 | Name | Student ID | GitHub |
 |---|---|---|
 | Neslihan Sandıkcı | 23118080063 | [@nesli11](https://github.com/nesli11) |
-| Feyza Öztürk | 24118080068 | [](https://github.com/FEYZA_KULLANICI_ADI) |
+| Feyza Öztürk | 24118080068 | [@FeyzaOzturk](https://github.com/FeyzaOzturk1) |
 
 ## Dataset
 Data from a wrist-worn device: accelerometer and rotation (IMU), 5 thermopile and 5 Time-of-Flight sensors.
