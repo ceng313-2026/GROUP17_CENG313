@@ -48,16 +48,6 @@ Both are late submissions (the competition is closed). Our 5-fold validation ave
 | 28.12.2026 | Data corrections, boosting + Extra Trees, Assignment 2 Kaggle submission |
 | 29.12.2026 | Final notebook: merged experiments, restart and run all, README update |
 
-Both are late submissions (the competition is closed). Our 5-fold validation average for the final model was 0.785, the same as the Kaggle private score.
-
-## Progress Log
-| Date | Work |
-|---|---|
-| 12.11.2026 | Assignment 1 notebook: problem definition, data overview, EDA |
-| 13.11.2026 | Preprocessing, Random Forest baseline, competition metric in `src/utils.py`, first Kaggle submission |
-| 28.12.2026 | IMU-only evaluation, richer features (v2), augmentation with thm/ToF removed |
-| 28.12.2026 | New motion / time-part / ToF features, separate IMU-only model, 5-fold validation, error analysis |
-| 29.12.2026 | Data corrections, boosting + Extra Trees, Assignment 2 Kaggle submission, final notebook |
 ## How to Download the Data
 1. Go to the [competition data page](https://www.kaggle.com/competitions/cmi-detect-behavior-with-sensor-data/data) and accept the competition rules.
 2. Download the dataset files (`train.csv`, `train_demographics.csv`, `test.csv`, `test_demographics.csv`).
