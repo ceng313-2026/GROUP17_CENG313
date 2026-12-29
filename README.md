@@ -34,7 +34,8 @@ Metric: Hierarchical F1 = average of binary F1 (BFRB vs not) and macro F1 over t
 | Date | Assignment | Model | Public | Private |
 |---|---|---|---|---|
 | 13.11.2026 | Assignment 1 | Random Forest baseline | 0.571 | 0.553 |
-| 29.12.2026 | **Assignment 2** | Boosting + Extra Trees, separate IMU-only model | **0.788** | **0.785** |
+| 28.12.2026 | Data corrections, boosting + Extra Trees, Assignment 2 Kaggle submission |
+| 29.12.2026 | Final notebook: merged experiments, restart and run all, README update |
 
 Both are late submissions (the competition is closed). Our 5-fold validation average for the final model was 0.785, the same as the Kaggle private score.
 
