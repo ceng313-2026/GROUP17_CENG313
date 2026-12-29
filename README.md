@@ -30,10 +30,21 @@ Metric: Hierarchical F1 = average of binary F1 (BFRB vs not) and macro F1 over t
 | Old best (v2 features + augmentation, RF) | 0.719 | 0.647 | 0.683 |
 | Final (boosting + Extra Trees, two models) | 0.818 | 0.752 | 0.785 |
 
-## Kaggle Submission History
+## Current Kaggle Score and Submission History
 | Date | Assignment | Model | Public | Private |
 |---|---|---|---|---|
 | 13.11.2026 | Assignment 1 | Random Forest baseline | 0.571 | 0.553 |
+| 28.12.2026 | **Assignment 2** | Boosting + Extra Trees, separate IMU-only model | **0.788** | **0.785** |
+
+Both are late submissions (the competition is closed). Our 5-fold validation average for the final model was 0.785, the same as the Kaggle private score.
+
+## Progress Log
+| Date | Work |
+|---|---|
+| 12.11.2026 | Assignment 1 notebook: problem definition, data overview, EDA |
+| 13.11.2026 | Preprocessing, Random Forest baseline, competition metric in `src/utils.py`, first Kaggle submission |
+| 28.12.2026 | IMU-only evaluation, richer features (v2), augmentation with thm/ToF removed |
+| 28.12.2026 | New motion / time-part / ToF features, separate IMU-only model, 5-fold validation, error analysis |
 | 28.12.2026 | Data corrections, boosting + Extra Trees, Assignment 2 Kaggle submission |
 | 29.12.2026 | Final notebook: merged experiments, restart and run all, README update |
 
